@@ -79,7 +79,7 @@ export default function Header() {
         </nav>
 
         <div className="hidden md:flex">
-          <a href="https://wa.me/5531984291818" className="btn-primary min-h-[48px] px-6 text-sm" aria-label="Agendar horário pelo WhatsApp">
+          <a href="https://sites.appbarber.com.br/barbersilvabarb-5hyc" className="btn-primary min-h-[48px] px-6 text-sm" aria-label="Agendar horário pelo App Barber">
             Agendar horário
           </a>
         </div>
@@ -139,7 +139,7 @@ export default function Header() {
                 ))}
               </motion.nav>
 
-              <motion.a variants={linkVariants} initial={shouldReduceMotion ? false : 'closed'} animate={motionState} exit={shouldReduceMotion ? undefined : 'exit'} href="https://wa.me/5531984291818" className="btn-primary mt-auto w-full">
+              <motion.a variants={linkVariants} initial={shouldReduceMotion ? false : 'closed'} animate={motionState} exit={shouldReduceMotion ? undefined : 'exit'} href="https://sites.appbarber.com.br/barbersilvabarb-5hyc" className="btn-primary mt-auto w-full">
                 Agendar horário
               </motion.a>
             </div>

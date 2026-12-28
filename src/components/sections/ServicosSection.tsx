@@ -1,6 +1,7 @@
 'use client';
 
-import { motion } from 'framer-motion';
+import { useState } from 'react';
+import { AnimatePresence, motion } from 'framer-motion';
 
 const services = [
   {
@@ -8,20 +9,69 @@ const services = [
     desc: 'Corte tesoura ou máquina com acabamento impecável na navalha.',
   },
   {
-    title: 'Barba Terapia',
+    title: 'Barboterapia',
     desc: 'Alinhamento completo, toalha quente e massagem facial relaxante.',
   },
   {
-    title: 'Combo Silva',
+    title: 'Clube Fortuna',
     desc: 'Corte + Barba com atendimento premium completo.',
   },
   {
     title: 'Acabamento',
-    desc: 'Manutenção do perfilado para manter o estilo impecável.',
+    desc: 'Manutenção do corte para manter o estilo impecável.',
   }
 ];
 
+const serviceCategories = [
+  {
+    title: 'Corte',
+    items: [
+      { name: 'Corte', duration: '30 min' },
+      { name: 'Corte e barba', duration: '1h' },
+      { name: 'Corte e barba expressa', duration: '1h' },
+      { name: 'Corte, barba e sobrancelha', duration: '1h' },
+      { name: 'Corte e sobrancelha na navalha', duration: '1h' },
+      { name: 'Corte e hidratação', duration: '1h' },
+      { name: 'Corte e selagem', duration: '2h' },
+      { name: 'Pezinho', duration: '15 min' },
+    ],
+  },
+  {
+    title: 'Barba',
+    items: [
+      { name: 'Barba', duration: '30 min' },
+      { name: 'Barba expressa', duration: '30 min' },
+      { name: 'Barboterapia', duration: '1h' },
+      { name: 'Barba e sobrancelha', duration: '1h' },
+      { name: 'Pezinho e barba', duration: '30 min' },
+      { name: 'Hidratação de barba', duration: '30 min' },
+    ],
+  },
+  {
+    title: 'Tratamentos capilares',
+    items: [
+      { name: 'Hidratação', duration: '30 min' },
+      { name: 'Nutrição capilar', duration: '30 min' },
+      { name: 'Reconstrução capilar', duration: '30 min' },
+      { name: 'Plástica capilar', duration: '1h' },
+      { name: 'Desondulação', duration: '1h' },
+      { name: 'Selagem', duration: '1h30' },
+      { name: 'Finalização', duration: '30 min' },
+    ],
+  },
+  {
+    title: 'Rosto',
+    items: [
+      { name: 'Sobrancelha na navalha', duration: '15 min' },
+      { name: 'Limpeza facial', duration: '1h' },
+      { name: 'Depilação nasal e orelha', duration: '30 min' },
+    ],
+  },
+];
+
 export default function ServicosSection() {
+  const [showAll, setShowAll] = useState(false);
+
   return (
     <section id="servicos" className="w-full bg-[#050505] relative z-10 py-32 overflow-hidden">
       {/* Luzes de fundo para evidenciar o blur */}
@@ -73,6 +123,36 @@ export default function ServicosSection() {
           ))}
         </div>
 
+        <div id="lista-servicos">
+          <AnimatePresence initial={false}>
+            {showAll && (
+              <motion.div
+                initial={{ height: 0, opacity: 0 }}
+                animate={{ height: 'auto', opacity: 1 }}
+                exit={{ height: 0, opacity: 0 }}
+                transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
+                className="overflow-hidden"
+              >
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-x-16 gap-y-12 pt-16">
+                  {serviceCategories.map((category) => (
+                    <div key={category.title}>
+                      <h4 className="text-2xl font-bold text-white mb-4">{category.title}</h4>
+                      <ul>
+                        {category.items.map((item) => (
+                          <li key={item.name} className="flex items-baseline justify-between gap-6 border-b border-white/10 py-3 text-lg">
+                            <span className="text-gray-300">{item.name}</span>
+                            <span className="shrink-0 text-base text-gray-400">{item.duration}</span>
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+                  ))}
+                </div>
+              </motion.div>
+            )}
+          </AnimatePresence>
+        </div>
+
         <motion.div 
           initial={{ opacity: 0 }}
           whileInView={{ opacity: 1 }}
@@ -80,9 +160,15 @@ export default function ServicosSection() {
           transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1], delay: 0.4 }}
           className="mt-16 flex justify-center"
         >
-          <a href="#" className="btn-primary">
-            Ver Todos os Serviços
-          </a>
+          <button
+            type="button"
+            onClick={() => setShowAll((current) => !current)}
+            aria-expanded={showAll}
+            aria-controls="lista-servicos"
+            className="btn-primary cursor-pointer"
+          >
+            {showAll ? 'Ver Menos' : 'Ver Todos os Serviços'}
+          </button>
         </motion.div>
 
       </div>

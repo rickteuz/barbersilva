@@ -28,7 +28,7 @@ export default function ClubeSection() {
             
             <ul className="space-y-4 mb-10 text-gray-300">
               <li className="flex items-center gap-3">
-                <span className="text-[#7b896f] text-xl">✓</span> Cortes ilimitados ou fixos (conforme plano)
+                <span className="text-[#7b896f] text-xl">✓</span> Serviços ilimitados (conforme o plano)
               </li>
               <li className="flex items-center gap-3">
                 <span className="text-[#7b896f] text-xl">✓</span> Prioridade na fila de agendamento
@@ -38,7 +38,7 @@ export default function ClubeSection() {
               </li>
             </ul>
 
-            <a href="#" className="btn-primary">
+            <a href="https://wa.me/5531984291818?text=Ol%C3%A1%2C%20vim%20do%20site%20e%20quero%20saber%20mais%20sobre%20o%20Clube%20Fortuna." className="btn-primary">
               Quero ser do Clube
             </a>
           </motion.div>
@@ -59,7 +59,7 @@ export default function ClubeSection() {
               <p className="text-gray-400 mb-8">O plano definitivo para quem não abre mão de estar sempre com o visual alinhado.</p>
               
               <div className="w-full bg-[#111] p-4 rounded-lg">
-                <p className="text-white font-medium">Corte + Barba Ilimitados</p>
+                <p className="text-white font-medium">Serviços Ilimitados</p>
               </div>
             </div>
           </motion.div>

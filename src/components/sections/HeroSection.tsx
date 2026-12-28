@@ -47,7 +47,7 @@ export default function HeroSection() {
           transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1], delay: 0.2 }}
           className="mt-12 flex flex-col gap-4 sm:flex-row"
         >
-          <a href="https://wa.me/5531984291818" className="btn-primary min-h-[56px] w-full px-8 text-base sm:w-auto md:text-lg">
+          <a href="https://sites.appbarber.com.br/barbersilvabarb-5hyc" className="btn-primary min-h-[56px] w-full px-8 text-base sm:w-auto md:text-lg">
             Agendar horário
           </a>
         </motion.div>

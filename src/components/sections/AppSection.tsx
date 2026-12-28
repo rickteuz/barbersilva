@@ -44,7 +44,7 @@ export default function AppSection() {
               </div>
 
               <div className="mt-12">
-                <a href="#" className="btn-primary w-full sm:w-auto">
+                <a href="https://sites.appbarber.com.br/barbersilvabarb-5hyc" className="btn-primary w-full sm:w-auto">
                   Agendar Agora
                 </a>
               </div>

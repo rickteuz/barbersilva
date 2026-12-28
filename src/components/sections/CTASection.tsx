@@ -36,7 +36,7 @@ export default function CTASection() {
           viewport={{ once: true }}
           transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1], delay: 0.2 }}
         >
-          <a href="https://wa.me/5531984291818" className="inline-flex items-center justify-center bg-[#fff8f3] text-[#0d0f0d] font-bold rounded-md hover:bg-[#7b896f] transition-colors shadow-2xl min-h-[56px] px-10 text-lg group">
+          <a href="https://sites.appbarber.com.br/barbersilvabarb-5hyc" className="inline-flex items-center justify-center bg-[#fff8f3] text-[#0d0f0d] font-bold rounded-md hover:bg-[#7b896f] transition-colors shadow-2xl min-h-[56px] px-10 text-lg group">
             Agendar Horário
             <span className="ml-3 group-hover:translate-x-1 transition-transform">→</span>
           </a>

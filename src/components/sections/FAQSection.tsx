@@ -14,7 +14,7 @@ const faqs = [
   },
   {
     question: 'Qual o tempo médio do serviço?',
-    answer: 'Um corte clássico dura em média 45 minutos. O combo Barba e Cabelo leva em torno de 1h30min, garantindo atenção a cada detalhe.',
+    answer: 'Um corte dura em média 30 minutos. O corte com barba leva em torno de 1 hora, garantindo atenção a cada detalhe.',
   }
 ];
 
